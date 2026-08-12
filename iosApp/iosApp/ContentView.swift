@@ -40,7 +40,7 @@ extension ContentView {
 }
 
 struct ListView: View {
-    let phrases: Array<String>
+    let phrases: [String]
 
     var body: some View {
         List(phrases, id: \.self) {
